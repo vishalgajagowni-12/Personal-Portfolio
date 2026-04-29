@@ -7,7 +7,7 @@ import image_3 from './assets/image3.jpeg';
 import image_4 from './assets/image4.jpeg';
 import image_5 from './assets/image5.jpeg';
 import image_6 from './assets/image6.jpeg';
-import video from './assets/video.MP4';
+import video from './assets/video.mp4';
 
 import { 
   Camera, 
