@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence, useScroll, useTransform, useSpring } from 'framer-motion';
-import vishal from './assets/vishal.jpeg';
+import vishal from './assets/Vishal.jpeg';
 import image_1 from './assets/image1.jpeg';
 import image_2 from './assets/image2.jpeg';
 import image_3 from './assets/image3.jpeg';
